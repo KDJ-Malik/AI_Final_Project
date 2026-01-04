@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-01-04T00:50:07.445079",
+  "data_source": "data/market_regimes_fcm.pkl",
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "regime": {
+        "agent": "Regime Detective",
+        "cluster_id": 0,
+        "regime_type": "CALM_MARKET",
+        "avg_confidence": 0.5000004828980865,
+        "std_confidence": 3.003722861533224e-07,
+        "membership_distribution": [
+          0.500000482898087,
+          0.499999517101913
+        ],
+        "interpretation": "Low volatility, stable regime detected",
+        "needs_discussion": false,
+        "reason": "4779 sequences aggregated"
+      },
+      "technical_validation": {
+        "agent": "Market Validator",
+        "ticker": "QCOM",
+        "current_volatility": 0.02180246655210712,
+        "price_change_pct": 9.853185300564249,
+        "agrees_with_regime": true,
+        "agreement_score": 0.8,
+        "suggests_discussion": false,
+        "reason": "Volatility 2.18% vs CALM_MARKET"
+      },
+      "explanation": {
+        "agent": "ExplanationAgent",
+        "cluster_id": 0,
+        "regime_type": "CALM_MARKET",
+        "confidence": 0.5000004828980865,
+        "explanation": "The market is classified as CALM_MARKET.\nAverage model confidence is 50.0%.\n\nFuzzy membership distribution:\nCluster 0: 0.50, Cluster 1: 0.50\n\nTechnical validation using QCOM shows agreement with the regime hypothesis.\nLow volatility, stable regime detected."
+      },
+      "synthesis": {
+        "agent": "SynthesisAgent",
+        "cluster_id": 0,
+        "final_assessment": "CALM_MARKET",
+        "conflict_detected": false,
+        "confidence": 0.40000038631846924
+      }
+    },
+    {
+      "cluster_id": 1,
+      "regime": {
+        "agent": "Regime Detective",
+        "cluster_id": 1,
+        "regime_type": "CALM_MARKET",
+        "avg_confidence": 0.5000004291644206,
+        "std_confidence": 2.708390812410001e-07,
+        "membership_distribution": [
+          0.4999995708355808,
+          0.5000004291644192
+        ],
+        "interpretation": "Low volatility, stable regime detected",
+        "needs_discussion": false,
+        "reason": "3936 sequences aggregated"
+      },
+      "technical_validation": {
+        "agent": "Market Validator",
+        "ticker": "QCOM",
+        "current_volatility": 0.021802467867776523,
+        "price_change_pct": 9.853185300564249,
+        "agrees_with_regime": true,
+        "agreement_score": 0.8,
+        "suggests_discussion": false,
+        "reason": "Volatility 2.18% vs CALM_MARKET"
+      },
+      "explanation": {
+        "agent": "ExplanationAgent",
+        "cluster_id": 1,
+        "regime_type": "CALM_MARKET",
+        "confidence": 0.5000004291644206,
+        "explanation": "The market is classified as CALM_MARKET.\nAverage model confidence is 50.0%.\n\nFuzzy membership distribution:\nCluster 0: 0.50, Cluster 1: 0.50\n\nTechnical validation using QCOM shows agreement with the regime hypothesis.\nLow volatility, stable regime detected."
+      },
+      "synthesis": {
+        "agent": "SynthesisAgent",
+        "cluster_id": 1,
+        "final_assessment": "CALM_MARKET",
+        "conflict_detected": false,
+        "confidence": 0.40000034333153645
+      }
+    }
+  ]
+}
